@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heaven House of Design | PVC Interior & Wallpaper</title>
+  <meta name="description" content="PVC wall panels, wallpapers, WPC interior & exterior design solutions" />
+  <style>
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#f7f7f7; color:#333; }
+    header { background:#111; color:#fff; padding:20px; text-align:center; }
+    header h1 { margin:0; font-size:32px; }
+    header p { margin:8px 0 0; font-size:16px; }
+    nav { background:#222; padding:10px; text-align:center; }
+    nav a { color:#fff; margin:0 12px; text-decoration:none; font-size:14px; }
+    .hero { background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7'); background-size:cover; background-position:center; color:#fff; padding:80px 20px; text-align:center; }
+    .hero h2 { font-size:36px; margin-bottom:10px; }
+    .hero p { font-size:18px; }
+    .btn { display:inline-block; margin-top:20px; padding:12px 24px; background:#e6b800; color:#000; text-decoration:none; border-radius:4px; font-weight:bold; }
+    section { padding:40px 20px; max-width:1100px; margin:auto; }
+    .services, .gallery { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:20px; }
+    .card { background:#fff; padding:20px; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,.1); text-align:center; }
+    .card h3 { margin-top:0; }
+    footer { background:#111; color:#fff; text-align:center; padding:20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Heaven House of Design</h1>
+    <p>Upgrade your walls, upgrade your vibe</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2>PVC Interior & Wallpaper Experts</h2>
+    <p>Waterproof • Durable • Modern Designs</p>
+    <a class="btn" href="#contact">Get Free Consultation</a>
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are specialists in PVC & WPC wall panels, modern wallpapers, and interior & exterior wall design solutions. Our goal is to transform your space with stylish, durable, and cost‑effective materials.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>PVC Wall Panels</h3><p>Waterproof, termite‑proof, long‑lasting panels.</p></div>
+      <div class="card"><h3>Designer Wallpapers</h3><p>Custom designs for homes & offices.</p></div>
+      <div class="card"><h3>WPC Panels</h3><p>Premium interior & exterior solutions.</p></div>
+      <div class="card"><h3>Custom Design</h3><p>Tailor‑made wall concepts for your space.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Our Work</h2>
+    <div class="gallery">
+      <div class="card">Project Image 1</div>
+      <div class="card">Project Image 2</div>
+      <div class="card">Project Image 3</div>
+      <div class="card">Project Image 4</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+    <p><strong>Email:</strong> heavenhouseofdesign@gmail.com</p>
+    <p><strong>Location:</strong> Your City, India</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Heaven House of Design. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
